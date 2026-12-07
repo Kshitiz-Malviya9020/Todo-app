@@ -1,8 +1,8 @@
 from fastapi import APIRouter
 
-router = APIRouter(tags=["Health"])
+health = APIRouter(tags=["Health"])
 
 
-@router.get("/health")
+@health.get("/health")
 async def health_check() -> dict[str, str]:
     return {"status": "healthy", "message": "Todo API is running"}
