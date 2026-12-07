@@ -11,9 +11,11 @@ dependencies = [
     "sqlalchemy",
     "alembic",
     "pymysql",
-    "pydantic",
+    "pydantic[email,email-validator]",
     "pydantic-settings",
     "python-dotenv",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt[crypto]>=2.15.1",
 ]
 
 [dependency-groups]
